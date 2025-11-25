@@ -6,6 +6,7 @@ from ... import models
 
 class AnswerCreateReq(BaseModel):
     answer: str
+    answerVN: str
     correct: bool
     correct_order: Union[int, None]
     points: int
@@ -24,11 +25,17 @@ class AnswerRes(AnswerCreateReq):
 class QuestionCreateReq(BaseModel):
     title: str
     question: str
+    questionVN: str
     points: int
     type: models.TypeEnum
     hint: Union[str, None]
+    hintVN: Union[str, None]
     solution_hint: Union[str, None]
+    solution_hintVN: Union[str, None]
     answers: List[AnswerCreateReq] = []
+    category: Union[str, None]
+    topic: Union[str, None]
+    difficulty: Union[str, None]
 
 
 class QuestionRes(QuestionCreateReq):

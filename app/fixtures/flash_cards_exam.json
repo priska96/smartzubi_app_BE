@@ -1,0 +1,691 @@
+{
+  "title": "Lager und Liefermanagement Quiz",
+  "score": 23,
+  "google_drive_link": "",
+  "questions": [
+    {
+        "id": 1,
+        "category": "Rechnen",
+        "topic": "Mengenberechnung",
+        "question": "Für einen Obstsalat werden 120 kg verzehrfertiges Obst benötigt. Der Schäl- und Putzverlust beträgt insgesamt 20 %. Berechnen Sie, wie viel Kilogramm Obst insgesamt eingekauft werden muss.",
+        "questionVN": "Để làm món salad trái cây, cần 120 kg trái cây đã sơ chế. Hao hụt do gọt vỏ và làm sạch là 20%. Hãy tính tổng lượng trái cây cần mua.",
+        "answers": [
+            {
+            "answer": "150 kg",
+            "answerVN": "150 kg",
+            "correct": true,
+            "correct_order": null,
+            "points": 1
+            }
+        ],
+        "solution_hint": "Rechnung: 100% - 20% Verlust = 80% Ausbeute. \nDreisatz: 120 kg = 80%. \n120 kg / 0,8 = 150 kg.",
+        "solution_hintVN": "Tính toán: 100% - 20% hao hụt = 80% thành phẩm. \nTam suất: 120 kg = 80%. \n120 kg / 0,8 = 150 kg.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 2,
+        "category": "Rechnen",
+        "topic": "Angebotsvergleich",
+        "question": "Du brauchst 50 Weizenbrötchen. Bäcker A verlangt 0,30 €/Stück (Lieferung 5,00 €). Bäcker B verlangt 0,25 €/Stück (Lieferung frei Haus). Welches Angebot ist günstiger?",
+        "questionVN": "Bạn cần 50 chiếc bánh mì trắng. Tiệm A tính 0,30 €/chiếc (giao hàng 5,00 €). Tiệm B tính 0,25 €/chiếc (giao hàng miễn phí). Đề nghị nào rẻ hơn?",
+        "answers": [
+            {
+            "answer": "Bäcker B ist günstiger (12,50 €).",
+            "answerVN": "Bäcker B rẻ hơn (12,50 €).",
+            "correct": true,
+            "correct_order": null,
+            "points": 1
+            }
+        ],
+        "solution_hint": "Bäcker A: (50 x 0,30 €) + 5,00 € = 20,00 €. | Bäcker B: 50 x 0,25 € = 12,50 €.",
+        "solution_hintVN": "Bäcker A: (50 x 0,30 €) + 5,00 € = 20,00 €. | Bäcker B: 50 x 0,25 € = 12,50 €.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 11,
+        "category": "Rechnen",
+        "topic": "Preiskalkulation",
+        "question": "500 g Erdbeeren kosten im Einkauf 2,40 €. Ermitteln Sie den Wareneinsatz für eine Portion Erdbeeren mit 200 g (Putzverlust nicht berücksichtigen).",
+        "questionVN": "500 g dâu tây có giá mua vào là 2,40 €. Hãy tính chi phí nguyên liệu cho một phần dâu tây 200 g (không tính hao hụt làm sạch).",
+        "answers": [
+            {
+            "answer": "0,96 €",
+            "answerVN": "0,96 €",
+            "correct": true,
+            "correct_order": null,
+            "points": 1
+            }
+        ],
+        "solution_hint": "2,40 € / 500 g = 0,0048 € pro g. \n0,0048 € * 200 g = 0,96 €.",
+        "solution_hintVN": "2,40 € / 500 g = 0,0048 € mỗi g. \n0,0048 € * 200 g = 0,96 €.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 12,
+        "category": "Rechnen",
+        "topic": "Rechnungserstellung",
+        "question": "Berechnen Sie den Rechnungsbetrag: 1x Tee (2,00€), 1x Espresso groß (2,50€), 2x Saftschorle (je 2,00€), 3x Tafelwasser (je 2,00€), 1x Filterkaffee groß (2,80€).",
+        "questionVN": "Hãy tính tổng số tiền hóa đơn: 1x Trà (2,00€), 1x Espresso lớn (2,50€), 2x Nước ép pha (mỗi ly 2,00€), 3x Nước khoáng (mỗi chai 2,00€), 1x Cà phê lọc lớn (2,80€).",
+        "answers": [
+            {
+            "answer": "17,30 €",
+            "answerVN": "17,30 €",
+            "correct": true,
+            "correct_order": null,
+            "points": 1
+            }
+        ],
+        "solution_hint": "2,00 + 2,50 + 4,00 (2x2) + 6,00 (3x2) + 2,80 = 17,30 €.",
+        "solution_hintVN": "Cộng tổng: 2,00 + 2,50 + 4,00 (2x2) + 6,00 (3x2) + 2,80 = 17,30 €.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 13,
+        "category": "Rechnen",
+        "topic": "Lohnabrechnung",
+        "question": "Ein Mitarbeiter hat 2.400 € Bruttogehalt. Die Lohnsteuer beträgt 187,50 €. Berechnen Sie die Kirchensteuer (Steuersatz 8%).",
+        "questionVN": "Một nhân viên có mức lương gộp 2.400 €. Thuế thu nhập là 187,50 €. Hãy tính thuế nhà thờ (thuế suất 8%).",
+        "answers": [
+            {
+            "answer": "15,00 €",
+            "answerVN": "15,00 €",
+            "correct": true,
+            "correct_order": null,
+            "points": 1
+            }
+        ],
+        "solution_hint": "Die Kirchensteuer berechnet sich auf die Lohnsteuer, nicht das Brutto! \n187,50 € * 0,08 = 15,00 €.",
+        "solution_hintVN": "Thuế nhà thờ được tính dựa trên thuế thu nhập (Lohnsteuer), không phải lương gộp! \n187,50 € * 0,08 = 15,00 €.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 14,
+        "category": "Rechnen",
+        "topic": "Notendurchschnitt",
+        "question": "Eine Auszubildende erreicht in 4 Modulen folgende Punkte: 86, 81, 85, 70. Alle Module werden gleich gewichtet. Berechnen Sie das Gesamtergebnis.",
+        "questionVN": "Một thực tập sinh đạt được số điểm sau trong 4 mô-đun: 86, 81, 85, 70. Tất cả các mô-đun đều có trọng số như nhau. Hãy tính kết quả chung cuộc.",
+        "answers": [
+            {
+            "answer": "80,5 Punkte",
+            "answerVN": "80,5 Điểm",
+            "correct": true,
+            "correct_order": null,
+            "points": 1
+            }
+        ],
+        "solution_hint": "(86 + 81 + 85 + 70) / 4 = 322 / 4 = 80,5.",
+        "solution_hintVN": "Trung bình cộng: (86 + 81 + 85 + 70) / 4 = 322 / 4 = 80,5.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 30,
+        "category": "Rechnen",
+        "topic": "Kalkulation Salat",
+        "question": "Ein Salatkopf kostet 1,68 € im Einkauf. Sie können daraus 6 Beilagensalate zubereiten. Ermitteln Sie den Wareneinsatz pro Portion.",
+        "questionVN": "Một cây xà lách có giá mua vào là 1,68 €. Bạn có thể chế biến được 6 phần salad ăn kèm từ đó. Hãy tính chi phí nguyên liệu cho mỗi phần.",
+        "answers": [
+            {
+                "answer": "0,28 €",
+                "answerVN": "0,28 €",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "1,68 € / 6 = 0,28 €.",
+        "solution_hintVN": "1,68 € / 6 phần = 0,28 €.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 31,
+        "category": "Rechnen",
+        "topic": "Gast-Rechnung",
+        "question": "Ehepaar Sommer bestellt: 1x Vanilleeis mit frischen Erdbeeren (8,60 €) und 1x Brombeerparfait mit Sahne (8,80 €). Es gibt 15% Rabatt auf das günstigere Dessert. Berechnen Sie den Gesamtbetrag.",
+        "questionVN": "Vợ chồng nhà Sommer gọi món: 1x Kem vani với dâu tươi (8,60 €) và 1x Parfait mâm xôi đen với kem tươi (8,80 €). Có giảm giá 15% cho món tráng miệng rẻ hơn. Hãy tính tổng số tiền.",
+        "answers": [
+            {
+                "answer": "16,11 €",
+                "answerVN": "16,11 €",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Günstigeres Dessert: 8,60 €. Rabatt: 8,60 * 0,15 = 1,29 €. \n8,60 - 1,29 = 7,31 €. \nGesamt: 7,31 + 8,80 = 16,11 €.",
+        "solution_hintVN": "Món rẻ hơn: 8,60 €. Giảm giá: 8,60 * 0,15 = 1,29 €. \nGiá sau giảm: 8,60 - 1,29 = 7,31 €. \nTổng cộng: 7,31 + 8,80 = 16,11 €.",
+        "difficulty": "schwer"
+    },
+    {
+        "id": 3,
+        "category": "Warenkunde",
+        "topic": "Tee vs. Teeähnliche Erzeugnisse",
+        "question": "Erläutern Sie den Unterschied zwischen 'Tee' und 'teeähnlichen Erzeugnissen'.",
+        "questionVN": "Giải thích sự khác biệt giữa 'Trà' (Tee) và 'các sản phẩm giống trà' (teeähnliche Erzeugnisse).",
+        "answers": [
+            {
+                "answer": "Tee stammt von der Teepflanze (Camellia sinensis). Teeähnliche Erzeugnisse sind Aufgüsse aus anderen Pflanzen.",
+                "answerVN": "Trà (Tee) từ cây trà (Camellia sinensis). Các sản phẩm giống trà (Teeähnliche) là nước hãm từ các loại cây khác.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Echter Tee: Schwarz, Grün, Weiß. Teeähnlich: Kräuter, Früchte, Pfefferminze.",
+        "solution_hintVN": "Trà thật: Đen, Xanh, Trắng. Giống trà: Thảo mộc, Trái cây, Bạc hà.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 4,
+        "category": "Warenkunde",
+        "topic": "Bier",
+        "question": "Nennen Sie zwei typische Merkmale eines Pils.",
+        "questionVN": "Kể tên hai đặc điểm tiêu biểu của bia Pils.",
+        "answers": [
+            {
+                "answer": "Stark gehopft (bitter), untergärig, helle goldgelbe Farbe, feinherb.",
+                "answerVN": "Nhiều hoa bia (đắng), lên men chìm (untergärig), màu vàng sáng, vị chát nhẹ.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Pils ist das meistgetrunkene Bier in Deutschland, untergärig gebraut.",
+        "solution_hintVN": "Pils là loại bia phổ biến nhất ở Đức, được ủ bằng phương pháp lên men chìm.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 5,
+        "category": "Warenkunde",
+        "topic": "Kaffeequalität",
+        "question": "Nennen Sie 5 Faktoren, die sich auf die Qualität einer Tasse Kaffee auswirken.",
+        "questionVN": "Kể tên 5 yếu tố ảnh hưởng đến chất lượng của một tách cà phê.",
+        "answers": [
+            {
+                "answer": "Wasserqualität, Temperatur, Mahlgrad, Menge, Maschinensauberkeit, Röstung, Brühdruck.",
+                "answerVN": "Chất lượng nước, nhiệt độ, độ xay, lượng cà phê, vệ sinh máy, độ rang, áp suất pha.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Alle Faktoren müssen zusammenspielen für das perfekte Ergebnis.",
+        "solution_hintVN": "Tất cả các yếu tố phải kết hợp hoàn hảo để có kết quả tốt nhất.",
+        "difficulty": "schwer"
+    },
+    {
+        "id": 15,
+        "category": "Warenkunde",
+        "topic": "Lagerung",
+        "question": "30 Schalen Erdbeeren werden angeliefert und sollen 2 Tage gelagert werden. Was ist die geeignetste Lagerform?",
+        "questionVN": "30 khay dâu tây được giao đến và cần bảo quản trong 2 ngày. Hình thức bảo quản nào là phù hợp nhất?",
+        "answers": [
+            {
+                "answer": "Auf flachen Gastronorm-Blechen im Pluskühlschrank.",
+                "answerVN": "Trên khay Gastronorm phẳng trong tủ mát.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Nicht in der tiefen Kiste lassen (Druckstellen) und nicht waschen (Schimmelgefahr). Flach lagern + Kühlung ist optimal.",
+        "solution_hintVN": "Không để trong thùng sâu (tránh dập nát) và không rửa trước (tránh nấm mốc). Xếp phẳng + làm lạnh là tối ưu.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 23,
+        "category": "Warenkunde",
+        "topic": "Veganes Dessert",
+        "question": "Welches dieser Desserts ist sicher vegan? 1. Mousse au Chocolat, 2. Rote Grütze mit Vanillesauce, 3. Rote Grütze mit gerösteten Haferflocken.",
+        "questionVN": "Món tráng miệng nào sau đây chắc chắn là thuần chay? 1. Mousse sô-cô-la, 2. Chè đỏ với sốt vani, 3. Chè đỏ với yến mạch rang.",
+        "answers": [
+            {
+                "answer": "3. Rote Grütze mit gerösteten Haferflocken",
+                "answerVN": "3. Rote Grütze (Chè đỏ) với yến mạch rang",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Mousse enthält meist Ei/Sahne, Vanillesauce Milch. Haferflocken und Rote Grütze sind pflanzlich.",
+        "solution_hintVN": "Mousse thường chứa trứng/kem, sốt vani chứa sữa. Yến mạch và Rote Grütze có nguồn gốc thực vật.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 25,
+        "category": "Warenkunde",
+        "topic": "Kaffeeservice",
+        "question": "Eine große Reisegruppe kommt an. Welches Kaffeeangebot ist am schnellsten serviert?",
+        "questionVN": "Một đoàn khách du lịch lớn đến. Hình thức phục vụ cà phê nào nhanh nhất?",
+        "answers": [
+            {
+                "answer": "Kannenweise Filterkaffee (Becher Standard-Filterkaffee).",
+                "answerVN": "Cà phê lọc phục vụ theo bình (Filterkaffee).",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Einzelne Espresso/Latte Macchiato dauern zu lange an der Maschine. Filterkaffee kann vorproduziert werden.",
+        "solution_hintVN": "Pha từng ly Espresso/Latte Macchiato mất quá nhiều thời gian. Cà phê lọc có thể pha sẵn số lượng lớn.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 32,
+        "category": "Warenkunde",
+        "topic": "Rezeptur Menge",
+        "question": "Für eine Senf-Vinaigrette brauchen Sie Olivenöl. Pro Portion rechnen Sie mit 40 ml. Sie haben ein Rezept für 1 Liter Olivenöl. Für wie viele Portionen reicht das?",
+        "questionVN": "Để làm sốt mù tạt giấm, bạn cần dầu ô liu. Mỗi phần tính là 40 ml. Bạn có công thức dùng cho 1 lít dầu ô liu. Công thức này đủ cho bao nhiêu phần?",
+        "answers": [
+            {
+                "answer": "25 Portionen",
+                "answerVN": "25 Phần",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "1000 ml / 40 ml = 25.",
+        "solution_hintVN": "1000 ml / 40 ml = 25.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 6,
+        "category": "Service",
+        "topic": "Reklamation",
+        "question": "Ein Gast reklamiert, dass der Tee 'überhaupt nicht schmeckt'. Wie reagieren Sie fachgerecht?",
+        "questionVN": "Một khách phàn nàn rằng trà 'không ngon chút nào'. Bạn phản ứng thế nào cho chuyên nghiệp?",
+        "answers": [
+            {
+                "answer": "Entschuldigen, Tee zurücknehmen, sofort neuen Tee anbieten, Ursache prüfen.",
+                "answerVN": "Xin lỗi, nhận lại trà, mời ngay trà mới, kiểm tra nguyên nhân.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "L-A-S-T Methode: Listen, Apologize, Solve, Thank.",
+        "solution_hintVN": "Phương pháp L-A-S-T: Lắng nghe, Xin lỗi, Giải quyết, Cảm ơn.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 33,
+        "category": "Service",
+        "topic": "Beschwerde Sättigung",
+        "question": "Ein Gast beschwert sich, er sei von der Portion nicht satt geworden. Wie reagieren Sie gastorientiert?",
+        "questionVN": "Một khách phàn nàn rằng anh ta không no với khẩu phần ăn. Bạn phản ứng thế nào để hướng tới khách hàng?",
+        "answers": [
+            {
+                "answer": "Das tut mir leid. Darf ich Ihnen nochmals die Karte bringen? (Dessert/Käse anbieten)",
+                "answerVN": "Tôi rất tiếc. Tôi có thể mang thực đơn lại cho quý khách không? (Mời món tráng miệng/phô mai)",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Vermeiden Sie Aussagen wie 'Andere werden immer satt' (das beleidigt den Gast) oder 'Pech gehabt'. Bieten Sie eine Lösung an.",
+        "solution_hintVN": "Tránh nói 'Người khác ăn đều no' (xúc phạm khách). Hãy đưa ra giải pháp.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 34,
+        "category": "Service",
+        "topic": "Verkaufsgespräch",
+        "question": "Bringen Sie diese Schritte in die richtige Reihenfolge: 1. Empfehlung aussprechen, 2. Bedarfsanalyse (Hunger/Vegetarisch?), 3. Begrüßung.",
+        "questionVN": "Sắp xếp các bước sau theo đúng thứ tự: 1. Đưa ra gợi ý, 2. Phân tích nhu cầu (Đói/Ăn chay?), 3. Chào hỏi.",
+        "answers": [
+            {
+                "answer": "3. Begrüßung -> 2. Bedarfsanalyse -> 1. Empfehlung.",
+                "answerVN": "3. Chào hỏi -> 2. Phân tích nhu cầu -> 1. Đưa ra gợi ý.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Erst Kontakt aufbauen, dann Wünsche ermitteln, dann passendes Angebot machen.",
+        "solution_hintVN": "Trước tiên tạo kết nối, sau đó tìm hiểu mong muốn, rồi mới đưa ra đề nghị phù hợp.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 35,
+        "category": "Service",
+        "topic": "Zusatzverkauf (Add-On)",
+        "question": "Welches Add-On passt am besten? Ein Gast bestellt nach dem Abendessen einen Wein.",
+        "questionVN": "Món gọi thêm (Add-On) nào phù hợp nhất? Một khách gọi rượu vang sau bữa tối.",
+        "answers": [
+            {
+                "answer": "Eine Käseplatte.",
+                "answerVN": "Một đĩa phô mai (Käseplatte).",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Morgens zum Milchkaffee passt ein Croissant, nachmittags zum Kaffee Kuchen. Abends zum Wein passt Käse.",
+        "solution_hintVN": "Buổi sáng: Cà phê sữa + Bánh sừng bò. Chiều: Cà phê + Bánh ngọt. Tối: Rượu vang + Phô mai.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 7,
+        "category": "Service",
+        "topic": "Buffet Vorbereitung",
+        "question": "Nennen Sie 3 Servicetätigkeiten zur Vorbereitung eines Frühstücksbuffets.",
+        "questionVN": "Kể tên 3 công việc phục vụ để chuẩn bị cho buffet sáng.",
+        "answers": [
+            {
+                "answer": "Tische eindecken, Menagen auffüllen, Beschilderung aufstellen, Vorlegebesteck, Geschirr bereitstellen.",
+                "answerVN": "Dọn bàn, châm đầy gia vị, đặt biển tên món, chuẩn bị dụng cụ gắp, bát đĩa.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Alles muss bereit sein, bevor der Gast kommt.",
+        "solution_hintVN": "Mọi thứ phải sẵn sàng trước khi khách đến.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 16,
+        "category": "Service",
+        "topic": "Materialkunde",
+        "question": "Welches Tuch eignet sich am besten für das streifenfreie Polieren von Gläsern?",
+        "questionVN": "Loại khăn nào phù hợp nhất để đánh bóng ly không để lại vết?",
+        "answers": [
+            {
+                "answer": "Geschirrtuch aus reinem Leinen.",
+                "answerVN": "Khăn lau bát đĩa bằng vải lanh nguyên chất (Leinen).",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Leinen fusselt nicht und nimmt Feuchtigkeit gut auf (wenn eingewaschen).",
+        "solution_hintVN": "Vải lanh không để lại bụi vải và thấm hút tốt.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 17,
+        "category": "Service",
+        "topic": "Serviceregeln",
+        "question": "Wo wird der Beilagensalat am Gästetisch üblicherweise platziert?",
+        "questionVN": "Salad ăn kèm thường được đặt ở đâu trên bàn khách?",
+        "answers": [
+            {
+                "answer": "Links vom Gast.",
+                "answerVN": "Bên trái của khách.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Hauptspeise mittig, Getränke rechts, Salat/Brot links.",
+        "solution_hintVN": "Món chính ở giữa, đồ uống bên phải, salad/bánh mì bên trái.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 18,
+        "category": "Service",
+        "topic": "Wäschepflege",
+        "question": "Was bedeutet ein 'P' im Kreis auf dem Wäscheetikett?",
+        "questionVN": "Ký hiệu chữ 'P' trong vòng tròn trên nhãn giặt có nghĩa là gì?",
+        "answers": [
+            {
+                "answer": "Chemische Reinigung möglich (Perchlorethylen).",
+                "answerVN": "Có thể giặt khô (dùng hoá chất Perchlorethylen).",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Wichtig für Berufsbekleidung und Tischwäsche, die nicht normal gewaschen werden darf.",
+        "solution_hintVN": "Quan trọng đối với đồng phục và khăn trải bàn không được giặt nước thông thường.",
+        "difficulty": "schwer"
+    },
+    {
+        "id": 8,
+        "category": "Hygiene",
+        "topic": "Umgang mit Eiern",
+        "question": "Welche Gefahr besteht bei frischen Eiern und wie beugen Sie vor?",
+        "questionVN": "Nguy cơ nào tồn tại với trứng tươi và bạn phòng ngừa như thế nào?",
+        "answers": [
+            {
+                "answer": "Salmonellengefahr. Eier kühl lagern, Hände waschen nach Kontakt, Speisen durcherhitzen.",
+                "answerVN": "Nguy cơ nhiễm khuẩn Salmonella. Bảo quản trứng lạnh, rửa tay sau khi tiếp xúc, nấu chín kỹ.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Salmonellen sterben erst bei über 70°C ab.",
+        "solution_hintVN": "Vi khuẩn Salmonella chỉ chết ở nhiệt độ trên 70°C.",
+        "difficulty": "schwer"
+    },
+    {
+        "id": 9,
+        "category": "Hygiene",
+        "topic": "Gefahrensymbole",
+        "question": "Was beachten Sie bei Reinigungsmitteln mit dem Symbol 'Ätzend'?",
+        "questionVN": "Bạn cần lưu ý gì với chất tẩy rửa có ký hiệu 'Ăn mòn'?",
+        "answers": [
+            {
+                "answer": "Schutzkleidung (Handschuhe/Brille), Dosieranleitung, nicht mischen.",
+                "answerVN": "Đồ bảo hộ (găng tay/kính), tuân thủ liều lượng, không trộn lẫn hoá chất.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Verätzungsgefahr für Haut und Augen.",
+        "solution_hintVN": "Nguy cơ ăn mòn da và mắt.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 24,
+        "category": "Logistik",
+        "topic": "FiFo-Prinzip",
+        "question": "Was bedeutet das FiFo-Prinzip beim Einräumen von Waren?",
+        "questionVN": "Nguyên tắc FiFo trong việc sắp xếp hàng hóa có nghĩa là gì?",
+        "answers": [
+            {
+                "answer": "First In - First Out. Neue Ware wird hinter die alte Ware gestellt.",
+                "answerVN": "Nhập trước - Xuất trước. Hàng mới xếp sau hàng cũ.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Damit die ältere Ware zuerst verbraucht wird und nicht verdirbt.",
+        "solution_hintVN": "Để hàng cũ được sử dụng trước và không bị hỏng.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 36,
+        "category": "Logistik",
+        "topic": "Warenannahme",
+        "question": "Welcher Schritt kommt zuerst bei der Warenannahme?",
+        "questionVN": "Bước nào diễn ra đầu tiên khi nhận hàng?",
+        "answers": [
+            {
+                "answer": "Überprüfung, ob die Lieferung für diesen Betrieb bestimmt ist.",
+                "answerVN": "Kiểm tra xem lô hàng có đúng địa chỉ người nhận không.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Erst Adresse prüfen, dann Menge/Qualität kontrollieren, dann Lieferschein unterschreiben, dann einlagern.",
+        "solution_hintVN": "Trước tiên kiểm tra địa chỉ, sau đó kiểm tra số lượng/chất lượng, ký phiếu giao hàng, rồi mới nhập kho.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 10,
+        "category": "Wirtschaftsdienst",
+        "topic": "Rechtslage Fundbüro",
+        "question": "Sie finden einen wertvollen Ring. Was tun Sie?",
+        "questionVN": "Bạn tìm thấy một chiếc nhẫn giá trị. Bạn làm gì?",
+        "answers": [
+            {
+                "answer": "Fund sofort melden (Vorgesetzter), Funddatum und Ort notieren.",
+                "answerVN": "Báo ngay việc nhặt được đồ (cho cấp trên), ghi lại ngày giờ và địa điểm.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Unterschlagung ist strafbar.",
+        "solution_hintVN": "Chiếm đoạt của rơi là phạm pháp.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 19,
+        "category": "Wirtschaftsdienst",
+        "topic": "Rechtsformen",
+        "question": "Wie hoch ist das gesetzlich vorgeschriebene Mindestkapital zur Gründung einer GmbH?",
+        "questionVN": "Vốn điều lệ tối thiểu theo luật định để thành lập công ty GmbH là bao nhiêu?",
+        "answers": [
+            {
+                "answer": "25.000 €",
+                "answerVN": "25.000 €",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Das Stammkapital muss mindestens 25.000 Euro betragen.",
+        "solution_hintVN": "Vốn điều lệ phải ít nhất là 25.000 Euro.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 20,
+        "category": "Recht",
+        "topic": "Betriebsrat",
+        "question": "Geschäftsführung und Betriebsrat einigen sich auf eine Urlaubsregelung. In welchem Dokument wird das festgehalten?",
+        "questionVN": "Ban giám đốc và hội đồng xí nghiệp thống nhất về quy định nghỉ phép. Điều này được ghi lại trong tài liệu nào?",
+        "answers": [
+            {
+                "answer": "In einer Betriebsvereinbarung.",
+                "answerVN": "Trong Thỏa ước doanh nghiệp (Betriebsvereinbarung).",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Regelt allgemeine Arbeitsbedingungen im Betrieb.",
+        "solution_hintVN": "Quy định các điều kiện làm việc chung trong doanh nghiệp.",
+        "difficulty": "schwer"
+    },
+    {
+        "id": 21,
+        "category": "Recht",
+        "topic": "Lohnfortzahlung",
+        "question": "Wie lange muss der Arbeitgeber im Krankheitsfall das Entgelt zu 100% weiterzahlen?",
+        "questionVN": "Người sử dụng lao động phải trả 100% lương trong bao lâu khi nhân viên bị ốm?",
+        "answers": [
+            {
+                "answer": "6 Wochen (42 Tage).",
+                "answerVN": "6 tuần (42 ngày).",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Danach zahlt die Krankenkasse das (niedrigere) Krankengeld.",
+        "solution_hintVN": "Sau đó bảo hiểm y tế sẽ trả tiền trợ cấp ốm đau (thấp hơn lương).",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 22,
+        "category": "Recht",
+        "topic": "AGG (Gleichbehandlung)",
+        "question": "Eine Stellenanzeige sucht 'weibliche Servicemitarbeiter, nicht älter als 25'. Welche zwei Verstöße liegen vor?",
+        "questionVN": "Một tin tuyển dụng tìm 'nhân viên phục vụ nữ, không quá 25 tuổi'. Hai vi phạm nào đang tồn tại?",
+        "answers": [
+            {
+                "answer": "Benachteiligung wegen des Geschlechts (weiblich) und des Alters (25).",
+                "answerVN": "Phân biệt đối xử về giới tính (nữ) và tuổi tác (25).",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Das Allgemeine Gleichbehandlungsgesetz (AGG) verbietet Diskriminierung in Stellenanzeigen.",
+        "solution_hintVN": "Luật Bình đẳng chung (AGG) cấm phân biệt đối xử trong tin tuyển dụng.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 26,
+        "category": "Wirtschaftsdienst",
+        "topic": "Nachhaltigkeit",
+        "question": "Eine Restaurantkette wirbt mit besonderem Umweltbewusstsein. Welche Maßnahme passt am besten?",
+        "questionVN": "Một chuỗi nhà hàng quảng cáo về ý thức bảo vệ môi trường đặc biệt. Biện pháp nào phù hợp nhất?",
+        "answers": [
+            {
+                "answer": "Bevorzugung saisonaler Produkte aus der Region.",
+                "answerVN": "Ưu tiên các sản phẩm theo mùa từ địa phương.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Spart Transportwege (CO2) und unterstützt lokale Wirtschaft.",
+        "solution_hintVN": "Tiết kiệm vận chuyển (CO2) và hỗ trợ kinh tế địa phương.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 37,
+        "category": "Recht",
+        "topic": "Schweigepflicht",
+        "question": "Welche Information darf eine Mitarbeiterin unter Berücksichtigung der Schweigepflicht bedenkenlos an Gäste weitergeben?",
+        "questionVN": "Thông tin nào nhân viên được phép cung cấp cho khách mà không vi phạm quy định bảo mật?",
+        "answers": [
+            {
+                "answer": "Die Informationen über Allergene in der Speise.",
+                "answerVN": "Thông tin về các chất gây dị ứng trong món ăn.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Rezepturen, Umsatzzahlen oder Einkaufspreise sind Betriebsgeheimnisse. Allergeninfos sind gesetzlich vorgeschrieben (LMIV).",
+        "solution_hintVN": "Công thức, doanh số hoặc giá nhập là bí mật kinh doanh. Thông tin dị ứng là bắt buộc theo luật.",
+        "difficulty": "mittel"
+    },
+    {
+        "id": 38,
+        "category": "Bürokommunikation",
+        "topic": "Dateiformate",
+        "question": "Sie wollen ein Plakat per E-Mail versenden und sicherstellen, dass das Layout beim Empfänger gleich bleibt. Welches Format wählen Sie?",
+        "questionVN": "Bạn muốn gửi poster qua email và đảm bảo bố cục không bị thay đổi. Bạn chọn định dạng nào?",
+        "answers": [
+            {
+                "answer": ".pdf (Portable Document Format)",
+                "answerVN": ".pdf (Portable Document Format)",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Word (.docx) oder Excel (.xlsx) können sich verschieben. PDF ist standardisiert fixiert.",
+        "solution_hintVN": "Word (.docx) hoặc Excel (.xlsx) có thể bị lỗi định dạng. PDF được cố định chuẩn hóa.",
+        "difficulty": "leicht"
+    },
+    {
+        "id": 39,
+        "category": "Marketing",
+        "topic": "Werbeplanung",
+        "question": "Wann sollten Plakate für eine Aktionswoche idealerweise aufgehängt werden?",
+        "questionVN": "Khi nào nên treo áp phích cho một tuần lễ khuyến mãi là lý tưởng nhất?",
+        "answers": [
+            {
+                "answer": "Ca. 4 Wochen vor Beginn der Aktion.",
+                "answerVN": "Khoảng 4 tuần trước khi bắt đầu chương trình.",
+                "correct": true,
+                "correct_order": null,
+                "points": 1
+            }
+        ],
+        "solution_hint": "Zu früh verpufft der Effekt, zu spät sehen es zu wenige Gäste.",
+        "solution_hintVN": "Quá sớm sẽ mất tác dụng, quá muộn thì ít khách nhìn thấy.",
+        "difficulty": "mittel"
+    }
+  ]
+}

@@ -8,12 +8,15 @@
       "points": 1,
       "type": "calculation",
       "question": "Wie hoch ist der durchschnittliche Lagerbestand? Rechnen Sie auf der Grundlage von 12 Monatsendwerten.",
+      "questionVN": "Trung bình tồn kho là bao nhiêu? Tính toán dựa trên 12 giá trị cuối tháng.",
       "situation": "Eine Lagerkartei weist folgende Werte auf: Datum; Zugang; Abgang; Bestand 01.01. ; 58; ; ...",
       "hint": "Verwenden Sie die Formel zur Berechnung des durchschnittlichen Lagerbestands.",
       "solution_hint": "\\[ \\text{Durchschnittlicher Lagerbestand} = \\frac{\\text{Anfangsbestand} + 12 \\cdot \\text{Monatsendbestände}}{13} \\]",
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "64,31",
+          "answerVN": "64,31",
           "correct": true,
           "correct_order": null,
           "points": 1
@@ -25,12 +28,15 @@
       "points": 1,
       "type": "calculation",
       "question": "Wie hoch ist die durchschnittliche Lagerdauer?",
+      "questionVN": "Thời gian lưu kho trung bình là bao nhiêu?",
       "situation": "Eine Lagerkartei weist folgende Werte auf: Datum; Zugang; Abgang; Bestand 01.01. ; 58; ; ...",
       "hint": "Nutzen Sie die Formel zur Berechnung der durchschnittlichen Lagerdauer.",
       "solution_hint": "\\[ \\text{Durchschnittliche Lagerdauer} = \\frac{360 \\text{ Tage}}{\\text{Umschlaghäufigkeit}} \\]",
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "124,57 Tage",
+          "answerVN": "124,57 ngày",
           "correct": true,
           "correct_order": null,
           "points": 1
@@ -42,24 +48,29 @@
       "points": 1,
       "type": "multiple_choice",
       "question": "Eine Lieferung mit Erdbeermarmelade ist am 05.06. bei Ihnen angekommen. 5 Wochen später entdecken Sie, dass sich in den Gläsern Kirschmarmelade befindet. Die Gläser wurden falsch etikettiert. Wann müssen Sie den Mangel rügen?",
+      "questionVN": "Một lô hàng mứt dâu đã đến nơi bạn vào ngày 05.06. 5 tuần sau, bạn phát hiện trong lọ lại là mứt anh đào. Các lọ bị dán nhãn sai. Khi nào bạn phải khiếu nại về khiếm khuyết?",
       "situation": null,
       "hint": "Berücksichtigen Sie den Unterschied zwischen einem offenen und einem versteckten Mangel.",
       "solution_hint": "Ein versteckter Mangel muss unverzüglich nach Entdeckung gerügt werden.",
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Unverzüglich nach Entdeckung des Mangels muss gerügt werden.",
+          "answerVN": "Phải khiếu nại ngay lập tức sau khi phát hiện khiếm khuyết.",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "6 Monate nach dem Kauf muss gerügt werden.",
+          "answerVN": "Phải khiếu nại 6 tháng sau khi mua.",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Nach Ablauf der Gewährleistungsfrist muss gerügt werden.",
+          "answerVN": "Phải khiếu nại sau khi hết thời hạn bảo hành.",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -71,30 +82,36 @@
       "points": 1,
       "type": "multiple_choice",
       "question": "Beim Wareneingang werden 100 Weinflaschen nicht erfasst. Welche Auswirkungen hat das?",
+      "questionVN": "Khi nhận hàng, 100 chai rượu không được ghi nhận. Điều này có ảnh hưởng gì?",
       "situation": null,
       "hint": "Denken Sie an die Rolle des Warenwirtschaftssystems und den Bestellprozess.",
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Es entstehen automatisch Stornos im System.",
+          "answerVN": "Hệ thống tự động tạo các đơn hủy.",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Der gespeicherte Lagerbestand stimmt nicht mit dem tatsächlichen Lagerbestand überein. Es könnte somit eine unnötige Bestellung vom Warenwirtschaftssystem veranlasst werden.",
+          "answerVN": "Tồn kho được lưu trữ không khớp với tồn kho thực tế. Do đó, hệ thống quản lý hàng hóa có thể tạo đơn đặt hàng không cần thiết.",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Die Lagerbestände werden automatisch korrigiert.",
+          "answerVN": "Tồn kho được tự động điều chỉnh.",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Es hat keine Auswirkungen, da die Mengen manuell angepasst werden.",
+          "answerVN": "Không có ảnh hưởng gì vì số lượng được điều chỉnh thủ công.",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -106,30 +123,36 @@
       "points": 1,
       "type": "multiple_choice",
       "question": "Sie werden aufgefordert, ein neues Passwort im Warenwirtschaftssystem einzurichten. Welches wäre geeignet?",
+      "questionVN": "Bạn được yêu cầu thiết lập mật khẩu mới trong hệ thống quản lý hàng hóa. Mật khẩu nào là phù hợp?",
       "situation": null,
       "hint": "Das Passwort sollte sicher und schwer zu erraten sein.",
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Eine Kombination aus Zahlen, Buchstaben und Sonderzeichen",
+          "answerVN": "Kết hợp số, chữ cái và ký tự đặc biệt",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Ihr Nachname, da leicht zu merken",
+          "answerVN": "Họ của bạn vì dễ nhớ",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Ihr Geburtsdatum",
+          "answerVN": "Ngày sinh của bạn",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Ihr Vorname, da ein persönlicher Bezug besteht",
+          "answerVN": "Tên của bạn vì có liên quan cá nhân",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -141,48 +164,57 @@
       "points": 5,
       "type": "multiple_choice",
       "question": "Wo können Sie Informationen über andere Lieferanten bekommen?",
+      "questionVN": "Bạn có thể lấy thông tin về các nhà cung cấp khác ở đâu?",
       "situation": "Die Einkaufskosten von Reinigungsmitteln sind gestiegen. Neue Lieferanten werden gesucht.",
       "hint": "Denken Sie an typische Informationsquellen im Gastronomiebereich.",
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Fachmessen",
+          "answerVN": "Hội chợ chuyên ngành",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Vertreterbesuche",
+          "answerVN": "Lượt thăm của đại diện",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Prospekte und Fachzeitschriften",
+          "answerVN": "Tài liệu quảng cáo và tạp chí chuyên ngành",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Fachmessen, Vertreterbesuche, Prospekte und Fachzeitschriften",
+          "answerVN": "Hội chợ chuyên ngành, Lượt thăm của đại diện, Tài liệu quảng cáo và tạp chí chuyên ngành",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Fachmessen, Vertreterbesuche, Prospekte und Fachzeitschriften",
+          "answerVN": "Hội chợ chuyên ngành, Lượt thăm của đại diện, Tài liệu quảng cáo và tạp chí chuyên ngành",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Privatkundenbewertungen im Internet",
+          "answerVN": "Đánh giá của khách hàng cá nhân trên mạng",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Interne Lagermitarbeiter befragen",
+          "answerVN": "Hỏi nhân viên kho nội bộ",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -194,18 +226,22 @@
       "points": 1,
       "type": "multiple_choice",
       "question": "Was bedeutet der Vermerk \"freibleibend\" der Firma Müller GmbH auf einem Angebot?",
+      "questionVN": "Ghi chú \"freibleibend\" (không ràng buộc) của công ty Müller GmbH trên báo giá có nghĩa là gì?",
       "situation": "Die Einkaufskosten von Reinigungsmitteln für den Restaurantbereich sind in der letzten Zeit stark gestiegen.",
       "hint": null,
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Mit dieser Freizeichnungsklausel schließt die Firma Müller GmbH eine rechtliche Bindung an das Angebot aus.",
+          "answerVN": "Với điều khoản miễn trừ trách nhiệm này, công ty Müller GmbH loại trừ sự ràng buộc pháp lý vào báo giá.",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Das Angebot muss innerhalb von 3 Tagen angenommen werden.",
+          "answerVN": "Báo giá phải được chấp nhận trong vòng 3 ngày.",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -217,18 +253,22 @@
       "points": 1,
       "type": "multiple_choice",
       "question": "Es wird überlegt, sich einer Einkaufsgemeinschaft anzuschließen. Was bedeutet das und welche Vorteile entstehen dadurch?",
+      "questionVN": "Đang cân nhắc tham gia một cộng đồng mua hàng. Điều này có nghĩa là gì và lợi ích nào phát sinh?",
       "situation": "Die Einkaufskosten von Reinigungsmitteln für den Restaurantbereich sind in der letzten Zeit stark gestiegen.",
       "hint": null,
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Eine Einkaufsgemeinschaft ist ein freiwilliger Zusammenschluss von Unternehmen, um bessere Konditionen beim Einkauf zu erhalten. Vorteile: Bessere Preise, bessere Lieferungs- und Zahlungsbedingungen, Unterstützung von Werbemaßnahmen.",
+          "answerVN": "Cộng đồng mua hàng là sự liên kết tự nguyện của các doanh nghiệp để nhận điều kiện mua hàng tốt hơn. Lợi ích: Giá tốt hơn, điều kiện giao hàng và thanh toán tốt hơn, hỗ trợ các biện pháp quảng cáo.",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Ein verpflichtender Zusammenschluss, der alle Beteiligten bindet.",
+          "answerVN": "Một sự liên kết bắt buộc ràng buộc tất cả các bên liên quan.",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -240,18 +280,22 @@
       "points": 1,
       "type": "multiple_choice",
       "question": "Auf eine Anfrage an einen Lieferanten über 100 Tischtücher erhalten Sie ein Angebot. Ist dadurch ein Kaufvertrag zustande gekommen?",
+      "questionVN": "Sau khi gửi yêu cầu cho nhà cung cấp về 100 khăn trải bàn, bạn nhận được một báo giá. Liệu hợp đồng mua bán đã được thành lập chưa?",
       "situation": null,
       "hint": null,
       "solution_hint": "Nein, ein Kaufvertrag entsteht erst durch Annahme des Angebots.",
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Nein, das Angebot muss noch angenommen werden.",
+          "answerVN": "Chưa, báo giá vẫn cần được chấp nhận.",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Ja, durch das Angebot wurde der Vertrag geschlossen.",
+          "answerVN": "Rồi, hợp đồng đã được ký kết qua báo giá.",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -263,12 +307,15 @@
       "points": 1,
       "type": "calculation",
       "question": "Sie erhalten folgendes Angebot für Kopierpapier: 4 Kartons mit je 10 Pack Inhalt, Listeneinkaufspreis netto je Karton: 42,00 €, Rabatt: 30 %, Skonto bei Zahlung innerhalb von 14 Tagen: 3 %, Fracht: 4,50 € pro Karton. Wie hoch ist der Bezugspreis für die gesamte Lieferung bei Zahlung innerhalb von 10 Tagen?",
+      "questionVN": "Bạn nhận được báo giá sau cho giấy photocopy: 4 thùng, mỗi thùng 10 gói, giá ninh yết ròng mỗi thùng: 42,00 €, chiết khấu: 30%, giảm giá thanh toán trong vòng 14 ngày: 3%, phí vận chuyển: 4,50 € mỗi thùng. Giá mua vào cho toàn bộ lô hàng khi thanh toán trong vòng 10 ngày là bao nhiêu?",
       "situation": null,
       "hint": null,
-      "solution_hint": "Berechnung: \n1. Listeneinkaufspreis: 42 € x 4 = 168 €\n2. Rabatt: 168 € x 30 % = 50,40 € \u2192 Zieleinkaufspreis: 117,60 €\n3. Skonto: 117,60 € x 3 % = 3,53 € \u2192 Bareinkaufspreis: 114,07 €\n4. Fracht: 4,50 € x 4 = 18,00 €\n5. Bezugspreis: 114,07 € + 18,00 € = 132,07 €",
+      "solution_hint": "Berechnung: \n1. Listeneinkaufspreis: 42 € x 4 = 168 €\n2. Rabatt: 168 € x 30 % = 50,40 € → Zieleinkaufspreis: 117,60 €\n3. Skonto: 117,60 € x 3 % = 3,53 € → Bareinkaufspreis: 114,07 €\n4. Fracht: 4,50 € x 4 = 18,00 €\n5. Bezugspreis: 114,07 € + 18,00 € = 132,07 €",
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "132,07 €",
+          "answerVN": "132,07 €",
           "correct": true,
           "correct_order": null,
           "points": 1
@@ -280,18 +327,22 @@
       "points": 1,
       "type": "multiple_choice",
       "question": "Was ist unter \"halbbarer Zahlung\" zu verstehen? Nennen Sie 3 Beispiele.",
+      "questionVN": "\"Thanh toán bán tiền mặt\" (halbbarer Zahlung) có nghĩa là gì? Kể 3 ví dụ.",
       "situation": null,
       "hint": null,
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Eine Zahlung, bei der nur der Empfänger ein Konto benötigt, z.B. zahlt der Zahlende bar auf ein Konto des Zahlungsempfängers Beispiele: Barscheck, Zahlschein, Nachnahme.",
+          "answerVN": "Một hình thức thanh toán trong đó chỉ người nhận cần có tài khoản, ví dụ người trả tiền nộp tiền mặt vào tài khoản của người nhận. Ví dụ: Sec tiền mặt, Phiếu thanh toán, Thanh toán khi nhận hàng.",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Eine Zahlung, die in zwei Raten erfolgt.",
+          "answerVN": "Một khoản thanh toán được thực hiện theo hai lần.",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -303,18 +354,22 @@
       "points": 1,
       "type": "multiple_choice",
       "question": "Was ist das besondere Merkmal bei einem Verrechnungsscheck?",
+      "questionVN": "Đặc điểm đặc biệt của sec thanh toán qua tài khoản (Verrechnungsscheck) là gì?",
       "situation": null,
       "hint": null,
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Ein Verrechnungsscheck (V-Scheck) ist ein Scheck, der von der bezogenen Bank nicht bar an den Inhaber ausgezahlt werden darf. Er wird in der Regel über ein Girokonto abgerechnet. So kann der Zahlungsweg nachverfolgt werden.",
+          "answerVN": "Sec thanh toán qua tài khoản (V-Scheck) là loại sec mà ngân hàng không được phép trả tiền mặt cho người giữ. Nó thường được thanh toán qua tài khoản vậy. Như vậy có thể theo dõi đường đi thanh toán.",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Der Scheck wird immer direkt bar ausgezahlt.",
+          "answerVN": "Sec luôn được trả tiền mặt trực tiếp.",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -326,30 +381,36 @@
       "points": 1,
       "type": "multiple_choice",
       "question": "Was ist der Zweck der Inventur? 1 richtige Antwort",
+      "questionVN": "Mục đích của kiểm kê là gì? 1 câu trả lời đúng",
       "situation": null,
       "hint": null,
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Sie ist eine wichtige Grundlage für den Jahresabschluss eines Unternehmens.",
+          "answerVN": "Đây là cơ sở quan trọng cho báo cáo tài chính cuối năm của doanh nghiệp.",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Sie gibt Aufschlüsse über die Höhe des Meldebestandes.",
+          "answerVN": "Nó cung cấp thông tin về mức tồn kho cảnh báo.",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Sie entscheidet über die Konditionen bei Bankkrediten.",
+          "answerVN": "Nó quyết định điều kiện vay ngân hàng.",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Sie wird benötigt, um \"Renner\" im Sortiment auszumachen.",
+          "answerVN": "Nó cần thiết để xác định sản phẩm bán chạy trong danh mục.",
           "correct": false,
           "correct_order": null,
           "points": 0
@@ -361,42 +422,50 @@
       "points": 6,
       "type": "ordering",
       "question": "Bringen Sie die Arbeitsschritte einer Inventur in die richtige Reihenfolge.",
+      "questionVN": "Sắp xếp các bước công việc của kiểm kê theo đúng thứ tự.",
       "situation": null,
       "hint": "Überlegen Sie sich die logische Abfolge der Schritte von der Erstellung der Belege bis zur Bestandskorrektur.",
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Erstellung der Inventurbelege.",
+          "answerVN": "Tạo phiếu kiểm kê.",
           "correct": true,
           "correct_order": 1,
           "points": 1
         },
         {
           "answer": "Verteilung der Inventurbelege an die Mitarbeiter/innen.",
+          "answerVN": "Phân phối phiếu kiểm kê cho nhân viên.",
           "correct": true,
           "correct_order": 2,
           "points": 1
         },
         {
           "answer": "Zählen, Messen, Wiegen.",
+          "answerVN": "Đếm, Đo, Cân.",
           "correct": true,
           "correct_order": 3,
           "points": 1
         },
         {
           "answer": "Eintragung der Ergebnisse in die Inventurbelege.",
+          "answerVN": "Ghi kết quả vào phiếu kiểm kê.",
           "correct": true,
           "correct_order": 4,
           "points": 1
         },
         {
           "answer": "Speichern der Inventurergebnisse im Warenwirtschaftsprogramm.",
+          "answerVN": "Lưu kết quả kiểm kê vào chương trình quản lý hàng hóa.",
           "correct": true,
           "correct_order": 5,
           "points": 1
         },
         {
           "answer": "Vornehmen von Bestandskorrekturen bei Inventurdifferenzen.",
+          "answerVN": "Thực hiện điều chỉnh tồn kho khi có chênh lệch kiểm kê.",
           "correct": true,
           "correct_order": 6,
           "points": 1
@@ -408,54 +477,64 @@
       "points": 4,
       "type": "multiple_choice",
       "question": "Ordnen Sie die Begriffe richtig zu.",
+      "questionVN": "Gán các thuật ngữ cho đúng.",
       "situation": null,
       "hint": null,
       "solution_hint": null,
+      "difficulty": "mittel",
       "answers": [
         {
           "answer": "Bestand, der mindestens im Lager vorhanden sein soll. => Mindestbestand",
+          "answerVN": "Tồn kho tối thiểu phải có trong kho. => Tồn kho tối thiểu (Mindestbestand)",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Bestand, der mindestens im Lager vorhanden sein soll. => Istbestand oder auch Durchschnittliche Lagerdauer genannt",
+          "answerVN": "Tồn kho tối thiểu phải có trong kho. => Tồn kho thực tế (Istbestand) hoặc thời gian lưu kho trung bình",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Bei der Inventur ermittelter Bestand. => Buchbestand",
+          "answerVN": "Tồn kho xác định qua kiểm kê. => Tồn kho ghi sổ (Buchbestand)",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Bei der Inventur ermittelter Bestand. => Istbestand",
+          "answerVN": "Tồn kho xác định qua kiểm kê. => Tồn kho thực tế (Istbestand)",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Bestand, bei dem die Einkaufsabteilung benachrichtigt wird. => Mindestbestand",
+          "answerVN": "Tồn kho mà bộ phận mua hàng được thông báo. => Tồn kho tối thiểu (Mindestbestand)",
           "correct": false,
           "correct_order": null,
           "points": 0
         },
         {
           "answer": "Bestand, bei dem die Einkaufsabteilung benachrichtigt wird. => Meldebestand",
+          "answerVN": "Tồn kho mà bộ phận mua hàng được thông báo. => Tồn kho cảnh báo (Meldebestand)",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Laut Buchhaltung vorhandener Bestand. => Buchbestand",
+          "answerVN": "Tồn kho hiện có theo sổ kế toán. => Tồn kho ghi sổ (Buchbestand)",
           "correct": true,
           "correct_order": null,
           "points": 1
         },
         {
           "answer": "Bestand, bei dem die Einkaufsabteilung benachrichtigt wird. => Meldebestand",
+          "answerVN": "Tồn kho mà bộ phận mua hàng được thông báo. => Tồn kho cảnh báo (Meldebestand)",
           "correct": false,
           "correct_order": null,
           "points": 0
